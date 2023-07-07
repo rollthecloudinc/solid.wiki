@@ -1,1 +1,1 @@
-SOLID is a framework for extending Quell.
+SOLID is a framework for extending Quell. SOLIDs are not installed. SOLIDS are loaded at runtime. No installation or recompiling of an application required.
