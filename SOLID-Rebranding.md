@@ -1,1 +1,1 @@
-@todo
+SOLID is a framework for extending Quell.
