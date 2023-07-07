@@ -1,1 +1,1 @@
-SOLID is a framework for extending Quell. SOLIDS are loaded at runtime. No installation or recompiling of an application required.
+SOLID is a framework for extending Quell. SOLIDS are loaded at runtime. No installation or recompiling of an application required. SOLIDS are small, independent Angular apps that can be hosted on a CDN as static files.
