@@ -4,7 +4,7 @@ This way we can maintain the structure of having one build repo for dev and anot
 * release-16.0.0-alpha.7
 * ...
 
-solids-build
+solids-build (aggregate managed plugins into single dev and prod build repos)
 
 * amcharts5
   * release-16.0.0-alpha.6
