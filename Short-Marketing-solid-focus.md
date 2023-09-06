@@ -1,0 +1,5 @@
+SOLIDs represent a transformative approach to Angular development. They are independent Angular applications that can be dynamically incorporated at runtime into any Quell/Spearhead based application. This allows for the creation of SOLIDs to extend the base platform independently, without needing to modify the core or host application.
+
+Developers can deploy SOLIDs on CDNs as standalone Angular apps that are loaded remotely, adding a new level of flexibility and efficiency to the Angular development process.
+
+The truly innovative part is when these SOLIDs are added at runtime in the browser while creating pages with the low-code editor, without the need for code changes or new software installations. This approach is a game-changer, making Angular development more dynamic, efficient, and scalable.
